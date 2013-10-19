@@ -6,11 +6,25 @@ Fork出项目后需要做的第一件事情：
 
 ```bash
 $ git remote add upstream [<origin project path>]
+$ git fetch upstream
 ```
 
 以后rebase的时候：
 ```bash
+$ git fetch upstream
 $ git rebase upstream [<branch>]
 ```
 
 注意之前先checkout到要rebase的分支中。
+
+用rebase减少merge
+-----
+当一个新特性在正在开发进程中而主仓库有更新时,如果直接使用`git pull upstream master`会产生一个merge提交,时间久了commit中会有大量的merge干扰并且网络图也会变得不利于code reveiw.这时如果使用`git rebase upstream master`,git首先会暂存你的commit,然后应用upsteam/master中的每一个patch,最后依次作用暂存的patch,当某个patch冲突时,需要你手动合并,并在合并后通过`git add <filename>`来添加合并后的文件到索引中,接着执行`git rebase --continue`来继续合并.
+
+
+需要注意的一件事情是,这件事情只建议对本地未公开提交的更改来进行.否则有两种情况:
+ - 你已经push到了远程的某个你拥有的分支(**这很重要**),这样你在本地rebase之后如果要推送到那个分支,还需要进行`git pull`,否则会被拒绝,但这样会产生merge,如果不想要在以后合并时产生多的merge,使用 `git push -f`,**请务必确保这个分支只有你在进行开发!**
+ - 你已经push到了远程的某个公共分支(即有人以它为基础开发). **绝对**不要rebase.否则其他人rebase你的分支时会遇到很大的迷惑。
+
+
+正因为如此,建议尽可能多的commit而只在有必要的时候push,因为修正本地仓库比修正远程仓库要容易的多.
