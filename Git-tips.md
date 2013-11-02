@@ -28,3 +28,13 @@ $ git rebase upstream [<branch>]
 
 
 正因为如此,建议尽可能多的commit而只在有必要的时候push,因为修正本地仓库比修正远程仓库要容易的多.
+
+使用stash暂存更改
+-----
+**情景**:当你working on a feature branch 的时候,很不幸的是stable branch有一个紧急的bug需要你修改.但你当前的进度不足以做一个commit,而当你运行`git checkout stable`的时候会提示你有未提交的更改.
+
+
+或许你会选择:`git add .`,`git commit -m "这是一个临时的提交"`.然后待你回到这个分支的时候再`git reset --soft HEAD^`或者`git reset HEAD^`(什么?你直接继续你的工作然后commit然后push了?想想其他人看到"这是一个临时的提交"时是什么想法).
+
+
+从现在起使用更贴近情景的命令[`git stash`](http://git-scm.com/book/ch6-3.html)吧!使用`git stash`将你的工作暂存在一个专门存放unfinished changes的stack中,当你回到这个feature branch时,使用`git stash pop`来恢复你的变更.
