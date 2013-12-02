@@ -38,3 +38,18 @@ $ git rebase upstream [<branch>]
 
 
 从现在起使用更贴近情景的命令[`git stash`](http://git-scm.com/book/ch6-3.html)吧!使用`git stash`将你的工作暂存在一个专门存放unfinished changes的stack中,当你回到这个feature branch时,使用`git stash pop`来恢复你的变更.
+
+修正由于各种自动格式化导致的换行问题
+-----
+如果设置了autocrlf或者在eclipse等IDE中格式化代码，可能导致由于换行符改变git显示整个文件都变化了。这时可以通过生成patch来过滤换行符的变化。
+首先找到一个换行符没有混乱上游的版本如a08ec.然后通过如下命令生成一个忽略空格变化的patch序列
+```bash
+$ git format-patch a08ec -w
+```
+这会生成以序号+commit内容的*.patch文件序列。
+然后按照次序运行
+```bash
+$ git am 000x-xx-xx-xx.patch --ignore-whitespace
+```
+期间可能会警告你有trailing space，不过并不会影响patch的过程。
+要注意的是经过这个过程新的commit的sha会发生改变，如果你已经提交到了公共仓库需要push -f
