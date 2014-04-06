@@ -12,7 +12,7 @@ $ git fetch upstream
 以后rebase的时候：
 ```bash
 $ git fetch upstream
-$ git rebase upstream [<branch>]
+$ git rebase upstream/[<branch>]
 ```
 
 注意之前先checkout到要rebase的分支中。
