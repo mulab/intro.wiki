@@ -1,4 +1,11 @@
 最基本的操作可以参考Github Help的[Bootcamp](https://help.github.com/categories/54/articles)系列（特别是[Fork A Repo](https://help.github.com/articles/fork-a-repo)）
+目录
+-----
+* [Fork后的项目如何更新](#fork后的项目如何更新)
+* [用rebase减少merge](#用rebase减少merge)
+* [使用stash暂存更改](#使用stash暂存更改)
+* [修正由于各种自动格式化导致的换行问题](#修正由于各种自动格式化导致的换行问题)
+* [Cheat Sheet](#cheat-sheet)
 
 Fork后的项目如何更新
 -----
