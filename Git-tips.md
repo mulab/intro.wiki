@@ -53,3 +53,7 @@ $ git am 000x-xx-xx-xx.patch --ignore-whitespace
 ```
 期间可能会警告你有trailing space，不过并不会影响patch的过程。
 要注意的是经过这个过程新的commit的sha会发生改变，如果你已经提交到了公共仓库需要push -f
+
+Cheat Sheet
+-------------
+![All text](http://mulab.github.io/try-git/git-cheat-sheet.svg)
