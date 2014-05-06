@@ -64,3 +64,7 @@ $ git am 000x-xx-xx-xx.patch --ignore-whitespace
 Cheat Sheet
 -------------
 ![All text](http://mulab.github.io/try-git/git-cheat-sheet.svg)
+
+Github Cheat Sheet
+------------
+这个[repo](https://github.com/tiimgreen/github-cheat-sheet)展示了Github很多酷炫的特性
