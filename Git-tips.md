@@ -5,6 +5,7 @@
 * [用rebase减少merge](#用rebase减少merge)
 * [使用stash暂存更改](#使用stash暂存更改)
 * [修正由于各种自动格式化导致的换行问题](#修正由于各种自动格式化导致的换行问题)
+* [fixup commit]
 * [Cheat Sheet](#cheat-sheet)
 
 Fork后的项目如何更新
@@ -61,6 +62,16 @@ $ git am 000x-xx-xx-xx.patch --ignore-whitespace
 期间可能会警告你有trailing space，不过并不会影响patch的过程。
 要注意的是经过这个过程新的commit的sha会发生改变，如果你已经提交到了公共仓库需要push -f
 
+Fixup Commit
+------
+本地开发过程中，发现自己之前某个commit有问题，一种解决办法当然是通过git rebase然后去修改那个commit。
+另外一种比较好的办法时，正常的解决这个问题，然后这样提交
+```bash
+$ git add .
+$ git commit --fixup=xxxxx # xxxxx is the commit id which has problem
+$ git rebase --autosquash xxxxx
+```
+另外，如果一个pull request被指出某个commit有问题也可以这样来修改该commit，之后再`git push -f`即可
 Cheat Sheet
 -------------
 ![All text](http://mulab.github.io/try-git/git-cheat-sheet.svg)
