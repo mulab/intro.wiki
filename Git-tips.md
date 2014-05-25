@@ -5,7 +5,7 @@
 * [用rebase减少merge](#用rebase减少merge)
 * [使用stash暂存更改](#使用stash暂存更改)
 * [修正由于各种自动格式化导致的换行问题](#修正由于各种自动格式化导致的换行问题)
-* [fixup commit]
+* [fixup commit](#fixup-commit)
 * [Cheat Sheet](#cheat-sheet)
 
 Fork后的项目如何更新
