@@ -88,3 +88,5 @@ Split Project
 0. 生成子repo分支 `repo user$ git subtree split -P <name-of-folder> -b <name-of-new-branch>`
 0. 本地初始化子repo `subrepo user$ git init && git pull </path/to/repo> <name-of-new-branch>`
 0. 推送子repo `subrepo user$ git remote add origin <git@github.com:my-user/new-repo.git>`,`subrepo user $git push origin -u master`
+
+[reference](http://stackoverflow.com/a/17864475/2581091)
