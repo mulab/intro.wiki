@@ -7,6 +7,7 @@
 * [修正由于各种自动格式化导致的换行问题](#修正由于各种自动格式化导致的换行问题)
 * [fixup commit](#fixup-commit)
 * [Cheat Sheet](#cheat-sheet)
+* [Split project](#split-project)
 
 Fork后的项目如何更新
 -----
@@ -79,3 +80,11 @@ Cheat Sheet
 Github Cheat Sheet
 ------------
 这个[repo](https://github.com/tiimgreen/github-cheat-sheet)展示了Github很多酷炫的特性
+
+Split Project
+------------
+将一个repo中的某个目录分离出来成为一个新的repo并带有commit history.
+
+0. 生成子repo分支 `repo user$ git subtree split -P <name-of-folder> -b <name-of-new-branch>`
+0. 本地初始化子repo `subrepo user$ git init && git pull </path/to/repo> <name-of-new-branch>`
+0. 推送子repo `subrepo user$ git remote add origin <git@github.com:my-user/new-repo.git>`,`subrepo user $git push origin -u master`
