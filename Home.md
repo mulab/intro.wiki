@@ -1,1 +1,1 @@
-Welcome to the GitIntro wiki!
+Welcome to the labmu introduction wiki!
