@@ -70,7 +70,7 @@ Fixup Commit
 ```bash
 $ git add .
 $ git commit --fixup=xxxxx # xxxxx is the commit id which has problem
-$ git rebase -i --autosquash xxxxx
+$ git rebase -i --autosquash xxxxx^
 ```
 另外，如果一个pull request被指出某个commit有问题也可以这样来修改该commit，之后再`git push -f`即可
 Cheat Sheet
