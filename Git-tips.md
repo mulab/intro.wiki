@@ -8,6 +8,7 @@
 * [fixup commit](#fixup-commit)
 * [Cheat Sheet](#cheat-sheet)
 * [Split project](#split-project)
+* [手动生成patch或打patch](#手动生成patch或打patch)
 
 Fork后的项目如何更新
 -----
@@ -90,3 +91,19 @@ Split Project
 0. 推送子repo `subrepo user$ git remote add origin <git@github.com:my-user/new-repo.git>`,`subrepo user $git push origin -u master`
 
 [reference](http://stackoverflow.com/a/17864475/2581091)
+
+## 手动生成patch或打patch
+根据patch命令的p0,p1选项不同，生成patch的方式两种。
+
+第一种方式在生成的patch要在根目录下使用，也就必须保证打patch的地方要与原来的项目具有相同的目录结构。
+```
+$ git diff <start-commit-id>..<end-commit-id> <file|dir> -w > xxx.patch # -w忽略空格
+$ patch -p1 < xxx.patch
+```
+第二种方式生成的patch要在生成patch的file/path对应的file/path所在的同级目录使用，无需打patch的项目与原来的项目有相同目录结构
+```
+$ git diff <start-commit-id>..<end-commit-id> <file|dir> -w --no-prefix > xxx.patch # --no-prefix生成的patch中没有目录前缀
+$ cp xxx.patch <where-to-patch>
+$ cd <where-to-patch>
+$ patch -p0 < xxx.patch
+```
