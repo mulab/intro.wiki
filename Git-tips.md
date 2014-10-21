@@ -9,6 +9,7 @@
 * [Cheat Sheet](#cheat-sheet)
 * [Split project](#split-project)
 * [手动生成patch或打patch](#手动生成patch或打patch)
+* [部分提交](#部分提交)
 
 Fork后的项目如何更新
 -----
@@ -107,3 +108,22 @@ $ cp xxx.patch <where-to-patch>
 $ cd <where-to-patch>
 $ patch -p0 < xxx.patch
 ```
+
+## 部分提交
+
+同一个文件中要分为两个部分来diff并且保证每部分可靠可如下进行:
+```
+$ git add -i
+```
+通过交互式提交选择`patch`, 并选择哪些trunk需要stage.
+
+为了测试该部分是否正确,需要将其他未提交的部分`stash`.
+
+```
+$ git stash -u -k
+```
+后面两个参数是重要的, `-k`表示需要stash未track的文件, 即保证当前提交的部分不依赖于未track的部分. `-u`则表示保留已经stage的部分, 即不stash在暂存取的部分.
+
+如此可以得到一个只暂存了通过`git add -i`提交的patch的状态, 并且还未做commit.
+
+在测试完成后, 通过`git commit`来完成部分提交, 之后`git stash pop`取出其他部分.
