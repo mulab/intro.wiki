@@ -123,3 +123,9 @@ deb-src http://security.ubuntu.com/ubuntu trusty-security universe
 deb http://security.ubuntu.com/ubuntu trusty-security multiverse
 deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
 ```
+
+## 安装docker
+```
+wget -qO- https://get.docker.com/ | sh
+sudo usermod -aG docker username
+```
