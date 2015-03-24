@@ -129,3 +129,13 @@ deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
 wget -qO- https://get.docker.com/ | sh
 sudo usermod -aG docker username
 ```
+
+## 安装docker-compose
+install pip
+```
+sudo apt-get install python-pip
+```
+install docker-compose
+```
+sudo pip install -U docker-compose
+```
