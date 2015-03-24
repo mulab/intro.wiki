@@ -49,3 +49,77 @@ sudo adduser username sudo
 ```
 
 注意,由于禁止了密码登陆,需要为该用户添加`.ssh/authorized_keys`, 添加时务必先`sudo su username`切换到该用户
+
+## 换源(14.04)
+校内tuna源v4
+```
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty main restricted
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty main restricted
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates main restricted
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates main restricted
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty universe
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty universe
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates universe
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates universe
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty multiverse
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty multiverse
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates multiverse
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-updates multiverse
+deb http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-backports main restricted universe multiverse
+deb-src http://mirrors.4.tuna.tsinghua.edu.cn/ubuntu trusty-backports main restricted universe multiverse
+
+deb http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb-src http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb http://security.ubuntu.com/ubuntu trusty-security universe
+deb-src http://security.ubuntu.com/ubuntu trusty-security universe
+deb http://security.ubuntu.com/ubuntu trusty-security multiverse
+deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
+```
+tuna v6
+```
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty main restricted
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty main restricted
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates main restricted
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates main restricted
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty universe
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty universe
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates universe
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates universe
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty multiverse
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty multiverse
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates multiverse
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-updates multiverse
+deb http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-backports main restricted universe multiverse
+deb-src http://mirrors.6.tuna.tsinghua.edu.cn/ubuntu trusty-backports main restricted universe multiverse
+
+deb http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb-src http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb http://security.ubuntu.com/ubuntu trusty-security universe
+deb-src http://security.ubuntu.com/ubuntu trusty-security universe
+deb http://security.ubuntu.com/ubuntu trusty-security multiverse
+deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
+```
+北交大ipv6
+```
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty main restricted
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty main restricted
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates main restricted
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates main restricted
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty universe
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty universe
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates universe
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates universe
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty multiverse
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty multiverse
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates multiverse
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty-updates multiverse
+deb http://mirror.bjtu.edu.cn/ubuntu/ trusty-backports main restricted universe multiverse
+deb-src http://mirror.bjtu.edu.cn/ubuntu/ trusty-backports main restricted universe multiverse
+
+deb http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb-src http://security.ubuntu.com/ubuntu trusty-security main restricted
+deb http://security.ubuntu.com/ubuntu trusty-security universe
+deb-src http://security.ubuntu.com/ubuntu trusty-security universe
+deb http://security.ubuntu.com/ubuntu trusty-security multiverse
+deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
+```
