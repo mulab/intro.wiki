@@ -47,3 +47,5 @@ sudo adduser username
 ```
 sudo adduser username sudo
 ```
+
+注意,由于禁止了密码登陆,需要为该用户添加`.ssh/authorized_keys`, 添加时务必先`sudo su username`切换到该用户
