@@ -147,3 +147,11 @@ install docker-compose
 ```
 sudo pip install -U docker-compose
 ```
+
+## 参考
+* https://help.ubuntu.com/lts/serverguide/advanced-installation.html
+* http://superuser.com/questions/83034/how-do-i-combine-two-hard-drives-in-ubuntu
+* http://en.wikipedia.org/wiki/Standard_RAID_levels
+* http://en.wikipedia.org/wiki/Nested_RAID_levels
+* http://en.wikipedia.org/wiki/GUID_Partition_Table
+* http://publib.boulder.ibm.com/infocenter/systemx/documentation/index.jsp?topic=/com.ibm.sysx.2583.doc/c_updating_firmware.html
