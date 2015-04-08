@@ -1,0 +1,31 @@
+本文适用对象: SA, User
+
+# Server
+
+按照 https://github.com/mulab/vpn 进行
+
+# Client
+
+## 配置说明
+
+默认生成的配置会使得所有的流量都走vpn
+
+### 配置不走vpn的route
+
+例如
+```
+route xxx.xxx.0.0 255.255.0.0 net_gateway
+```
+
+### 默认不走vpn并配置走vpn的route
+
+首先注释vpn配置文件的最后一行
+```
+# redirect-gateway def1
+```
+
+然后添加
+```
+route-nopull # 默认不使用vpn
+route 172.17.0.0 255.255.0.0 vpn_gateway # 配置docker网段走vpn, 如此连接vpn后可以访问服务器上的容器
+```
