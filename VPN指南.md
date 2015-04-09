@@ -26,6 +26,6 @@ route xxx.xxx.0.0 255.255.0.0 net_gateway
 
 然后添加
 ```
-route-nopull # 默认不使用vpn
+route-nopull # 不从服务器pull
 route 172.17.0.0 255.255.0.0 vpn_gateway # 配置docker网段走vpn, 如此连接vpn后可以访问服务器上的容器
 ```
