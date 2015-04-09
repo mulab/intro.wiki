@@ -6,6 +6,12 @@
 
 # Client
 
+## 安装说明
+
+### Ubuntu
+
+`sudo apt-get openvpn`
+
 ## 配置说明
 
 默认生成的配置会使得所有的流量都走vpn
