@@ -41,3 +41,10 @@ route 172.17.42.1 255.255.0.0 vpn_gateway # 配置docker网段走vpn, 如此连�
 ```
 push "route 172.17.42.1 255.255.0.0"
 ```
+
+### 配置client和server子网互访
+
+参考
+http://openvpn.net/index.php/open-source/documentation/howto.html
+中的
+Expanding the scope of the VPN to include additional machines on either the client or server subnet
