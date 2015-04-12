@@ -12,6 +12,8 @@
 
 `sudo apt-get openvpn`
 
+将生成的`[client].opt`重命名为`[client].conf`然后放在`/etc/openvpn`目录下, 修改`/etc/default/openvpn`中将`AUTOSTART=all`加入.然后`sudo service openvpn start`
+
 ## 配置说明
 
 默认生成的配置会使得所有的流量都走vpn
