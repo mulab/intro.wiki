@@ -39,7 +39,7 @@ route 172.17.42.1 255.255.0.0 vpn_gateway # 配置docker网段走vpn, 如此连�
 或者不在客户端修改route, 而在服务端配置
 
 ```
-push "route 172.17.42.1 255.255.0.0"
+push "route 172.17.0.0 255.255.0.0"
 ```
 
 ### 配置client和server子网互访
