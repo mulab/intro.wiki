@@ -21,3 +21,5 @@
 7. `docker ps`和`ifconfig`确认docker daemon启动并且ip正确.
 
 [参考](https://docs.docker.com/articles/networking/) #Customizing docker0
+
+然后按照[VPN 指南](https://github.com/mulab/intro/wiki/VPN%E6%8C%87%E5%8D%97) 中的[配置client和server子网互访](https://github.com/mulab/intro/wiki/VPN%E6%8C%87%E5%8D%97#%E9%85%8D%E7%BD%AEclient%E5%92%8Cserver%E5%AD%90%E7%BD%91%E4%BA%92%E8%AE%BF)设置多台host machine的docker网络互相访问
