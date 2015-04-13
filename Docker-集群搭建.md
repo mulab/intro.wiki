@@ -12,7 +12,7 @@
 
 对其他的主机, 按照如下步骤修改docker的bridge ip范围, 这是为了让多台host machine之间的docker网络能够通过vpn共享所必需的.
 
-1. 修改`/etc/default/docker` 加入`DOCKER_OPTS="--bip 10.0.0.1/16"` (假设该台host machine的docker网段为10.0.0.1-10.0.255.255)
+1. 修改`/etc/default/docker` 加入`DOCKER_OPTS="--bip 10.0.0.1/16"` (假设该台host machine的docker网段为10.0.0.0-10.0.255.255, 网关地址为10.0.0.1)
 2. 停止docker服务.`sudo service docker stop`.
 3. 安装`brctl`
 4. 清除旧有的nat规则`iptables -t nat -F`
