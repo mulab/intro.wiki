@@ -27,3 +27,9 @@ docker push <registry-host>/ubuntu:14.04
 ```
 docker pull <registry-host>/ubuntu:14.04
 ```
+
+## LabmU registry
+
+目前在405的服务器上搭建了registry, 需要通过VPN访问, 连接VPN并将dns nameserver设置为59.66.250.44, registry的host地址是registry.node.consul
+
+对于非Linux系统使用boot2docker时由于运行在虚拟机中, 需要修改虚拟机的网络设置以让虚拟机能使用host的VPN(TBD).
