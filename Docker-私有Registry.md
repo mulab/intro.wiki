@@ -32,4 +32,8 @@ docker pull <registry-host>/ubuntu:14.04
 
 目前在405的服务器上搭建了registry, 需要通过VPN访问, 连接VPN并将dns nameserver设置为59.66.250.44, registry的host地址是registry.node.consul
 
-对于非Linux系统使用boot2docker时由于运行在虚拟机中, 需要修改虚拟机的网络设置以让虚拟机能使用host的VPN(TBD).
+目前boot2docker能够使用宿主的vpn网络, 但是要注意如果vpn server上使用的docker网段是默认网段, 需要修改boot2docker种docker0的网段
+
+例如:
+
+`boot2docker ssh`进入虚拟机, 在`/var/lib/boot2docker/`下新建`profile`, 内容为`EXTRA_ARGS="--bip 10.255.42.1/16"`, 然后退出虚拟机后`boot2docker restart`即可
