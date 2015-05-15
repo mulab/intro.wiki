@@ -227,6 +227,20 @@ Rounding size to boundary between physical extents: 1.82 TiB
   Extending logical volume root to 3.63 TiB
   Insufficient free space: 477103 extents needed, but only 476932 available
 ```
+最后, 我们需要`sudo resize2fs /dev/IBM-vg/root`来刷新文件系统
+```
+cgcgbcbc@IBM:~$ df -h
+Filesystem                Size  Used Avail Use% Mounted on
+/dev/mapper/IBM--vg-root  3.6T  1.7G  3.5T   1% /
+none                      4.0K     0  4.0K   0% /sys/fs/cgroup
+udev                      2.0G  4.0K  2.0G   1% /dev
+tmpfs                     395M  532K  394M   1% /run
+none                      5.0M     0  5.0M   0% /run/lock
+none                      2.0G     0  2.0G   0% /run/shm
+none                      100M     0  100M   0% /run/user
+/dev/sda2                 237M   83M  142M  37% /boot
+/dev/sda1                 511M  3.4M  508M   1% /boot/efi
+```
 ## 参考
 * https://help.ubuntu.com/lts/serverguide/advanced-installation.html
 * http://superuser.com/questions/83034/how-do-i-combine-two-hard-drives-in-ubuntu
