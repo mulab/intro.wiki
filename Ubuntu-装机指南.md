@@ -9,10 +9,11 @@
 * [换源](#%E6%8D%A2%E6%BA%901404)
 * [docker](#%E5%AE%89%E8%A3%85docker)
 * [compose](#%E5%AE%89%E8%A3%85docker-compose)
+* [LVM](#LVM)
 
 ## 安装
 
-按照安装说明即可。请注意如果RAID或LVM尝试失败，则务必不要浪费时间，使用默认的LVM分区即可。
+按照安装说明即可。请注意如果RAID或LVM尝试失败，则务必不要浪费时间，使用默认的LVM分区即可。稍后可手动添加硬盘到LVM group中.
 
 安装时注意在选择软件时要使用空格选择openssh
 
@@ -148,6 +149,84 @@ install docker-compose
 sudo pip install -U docker-compose
 ```
 
+## LVM
+
+首先将新的硬盘格式化, 例如:
+```
+cgcgbcbc@IBM:/dev$ ls sd*
+sda  sda1  sda2  sda3  sdb
+```
+这里的sda是我们安装系统的物理卷, sdb是另外一盘硬盘,我们首先查看当前系统的文件格式:
+```
+cgcgbcbc@IBM:/dev$ sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
+NAME                      FSTYPE        SIZE MOUNTPOINT LABEL
+sda                                     1.8T            
+|-sda1                    vfat          512M /boot/efi  
+|-sda2                    ext2          244M /boot      
+`-sda3                    LVM2_member   1.8T            
+  |-IBM--vg-root (dm-0)   ext4          1.8T /          
+  `-IBM--vg-swap_1 (dm-1) swap            4G [SWAP]   
+```
+现有硬盘的格式是ext4,我们将新硬盘也格式化为ext4:
+```
+cgcgbcbc@IBM:/dev$ sudo mkfs.ext4 /dev/sdb
+mke2fs 1.42.9 (4-Feb-2014)
+/dev/sdb is entire device, not just one partition!
+Proceed anyway? (y,n) y
+Filesystem label=
+OS type: Linux
+Block size=4096 (log=2)
+Fragment size=4096 (log=2)
+Stride=0 blocks, Stripe width=0 blocks
+122101760 inodes, 488378646 blocks
+24418932 blocks (5.00%) reserved for the super user
+First data block=0
+Maximum filesystem blocks=4294967296
+14905 block groups
+32768 blocks per group, 32768 fragments per group
+8192 inodes per group
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632, 2654208, 
+	4096000, 7962624, 11239424, 20480000, 23887872, 71663616, 78675968, 
+	102400000, 214990848
+
+Allocating group tables: done                            
+Writing inode tables: done                            
+Creating journal (32768 blocks): done
+Writing superblocks and filesystem accounting information: done       
+```
+初始化:`sudo pvcreate /dev/sdb`
+```
+# 通过 sudo lvm 进入lvm shell中.
+lvm> pvcreate /dev/sdb
+  Physical volume "/dev/sdb" successfully created
+```
+添加卷:
+```
+lvm> vgextend IBM-vg /dev/sdb
+  Volume group "IBM-vg" successfully extended
+```
+扩大根分区
+```
+lvm> lvs
+  LV     VG     Attr      LSize Pool Origin Data%  Move Log Copy%  Convert
+  root   IBM-vg -wi-ao--- 1.81t                                           
+  swap_1 IBM-vg -wi-ao--- 3.99g                                           
+lvm> lvextend -L +1.81T /dev/IBM-vg/root
+  Rounding size to boundary between physical extents: 1.81 TiB
+  Extending logical volume root to 3.62 TiB
+  Logical volume root successfully resized
+lvm> lvs
+  LV     VG     Attr      LSize Pool Origin Data%  Move Log Copy%  Convert
+  root   IBM-vg -wi-ao--- 3.62t                                           
+  swap_1 IBM-vg -wi-ao--- 3.99g   
+```
+注意, 不要试图将磁盘的整个剩余都用来extend, 否则会报错
+```
+Rounding size to boundary between physical extents: 1.82 TiB
+  Extending logical volume root to 3.63 TiB
+  Insufficient free space: 477103 extents needed, but only 476932 available
+```
 ## 参考
 * https://help.ubuntu.com/lts/serverguide/advanced-installation.html
 * http://superuser.com/questions/83034/how-do-i-combine-two-hard-drives-in-ubuntu
