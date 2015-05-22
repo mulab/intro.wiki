@@ -14,7 +14,7 @@
 
 1. 修改`/etc/default/docker` 加入`DOCKER_OPTS="--bip 10.0.0.1/16"` (假设该台host machine的docker网段为10.0.0.0-10.0.255.255, 网关地址为10.0.0.1)
 2. 停止docker服务.`sudo service docker stop`.
-3. 安装`brctl`
+3. 安装`brctl`,`sudo apt-get install bridge-utils`
 4. 清除旧有的nat规则`iptables -t nat -F`
 5. 删除docker0,`sudo ifconfig docker0 down`,`sudo brctl delbr docker0`
 6. 启动docker, `sudo service docker start`
