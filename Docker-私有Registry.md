@@ -30,7 +30,7 @@ docker pull <registry-host>/ubuntu:14.04
 
 ## LabmU registry
 
-目前在405的服务器上搭建了registry, 需要通过VPN访问, 连接VPN并将dns nameserver设置为59.66.250.44, registry的host地址是registry.node.consul
+目前在4服务器上搭建了registry, 需要通过VPN访问, registry的host地址是registry.service.lab.mu
 
 目前boot2docker能够使用宿主的vpn网络, 但是要注意如果vpn server上使用的docker网段是默认网段, 需要修改boot2docker种docker0的网段
 
