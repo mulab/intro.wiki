@@ -31,11 +31,11 @@ PATH属性已存在，可直接编辑，在原来变量后追加：;%JAVA_HOME%\
 用于同步网络请求，OkHttp会从很多常用的连接问题中自动恢复。如果您的服务器配置了多个IP地址，当第一个IP连接失败的时候，OkHttp会自动尝试下一个IP。OkHttp还处理了代理服务器问题和SSL握手失败问题。
 ## [reactive-android](https://github.com/ReactiveX/RxAndroid)
 响应式编程框架。
-## AsyncHttpClient
-用于异步网络请求。目前和android 6 不兼容
+## ~~AsyncHttpClient~~
+用于异步网络请求。目前和android6不兼容，计划完全抛弃。
 
 # 学习任务
-开始之前请先找[胡皓宇](mailto:im@huhaoyu.com)确认具体任务:D。
+开始之前请先找[胡皓宇](mailto:im@huhaoyu.com)确认具体任务:D，前期可能以写ui为主。
 * 学习java可以考虑各大mooc在线教育网站。
 * Android官方[training](http://cs.szpt.edu.cn/android/training/index.html)。
 * 熟悉和掌握生命周期。
