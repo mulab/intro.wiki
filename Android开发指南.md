@@ -6,7 +6,7 @@ JDK的全称是Java SE Development Kit，也就是Java 开发工具箱。JDK是J
 
 ## 配置Windows上JDK的变量环境
 ### JAVA_HOME
-先设置这个系统变量名称，变量值为JDK在你电脑上的安装路径，例如：C:\Program Files\Java\jdk1.8.0_20。创建好后则可以利用%JAVA_HOME%作为JDK安装目录的统一引用路径。
+先设置这个系统变量名称，变量值为JDK在你电脑上的安装路径，例如：`C:\Program Files\Java\jdk1.8.0_20`。创建好后则可以利用%JAVA_HOME%作为JDK安装目录的统一引用路径。
 ### Path
 PATH属性已存在，可直接编辑，在原来变量后追加：;%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin 。
 ### CLASSPATH 
