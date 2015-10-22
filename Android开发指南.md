@@ -33,6 +33,7 @@ PATH属性已存在，可直接编辑，在原来变量后追加：;%JAVA_HOME%\
 用于异步网络请求。
 
 # 学习任务
+开始之前请先找胡皓宇确认具体任务:D。
 * 学习java可以考虑各大mooc在线教育网站。
 * Android官方[training](http://cs.szpt.edu.cn/android/training/index.html)。
 * 熟悉和掌握生命周期。
