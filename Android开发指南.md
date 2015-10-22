@@ -26,7 +26,7 @@ PATH属性已存在，可直接编辑，在原来变量后追加：;%JAVA_HOME%\
 
 # 可用的第三方库
 ## [Butterknife](https://github.com/JakeWharton/butterknife)
-注入框架，简化代码编写。
+视图注入框架，简化视图代码编写。
 ## [okhttp](http://square.github.io/okhttp/)
 用于同步网络请求，OkHttp会从很多常用的连接问题中自动恢复。如果您的服务器配置了多个IP地址，当第一个IP连接失败的时候，OkHttp会自动尝试下一个IP。OkHttp还处理了代理服务器问题和SSL握手失败问题。
 ## AsyncHttpClient
