@@ -1,6 +1,8 @@
 # 环境配置
 
 ## 安装JDK
+Install [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) first.
+
 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)选择自己电脑系统的对应版本即可。
 JDK的全称是Java SE Development Kit，也就是Java 开发工具箱。JDK是Java的核心，包含了Java的运行环境（Java Runtime Environment），一堆Java工具和给开发者开发应用程序时调用的Java类库。
 
@@ -15,11 +17,15 @@ PATH属性已存在，可直接编辑，在原来变量后追加：;%JAVA_HOME%\
 注意变量值字符串前面有一个"."表示当前目录，设置CLASSPATH 的目的，在于告诉Java执行环境，在哪些目录下可以找到您所要执行的Java程序所需要的类或者包。
 
 ##下载安装Android Studio
+You can download Android SDK manager and Android Studio from [here](http://developer.android.com/sdk/index.html#Other). (You can utilize IPv6 and your weapons to cross the GFW and download things in the SDK.)
+
 * Android Studio官方网站地址 http://developer.android.com/sdk/installing/studio.html
 * Android安卓开发国内镜像 http://wear.techbrood.com/sdk/installing/studio.html
 
 ## Android SDK Manager
 下载更新build tools，sdk，support library等。
+
+It is recommended to keep only one copy of SDK on your computer, and share it among multiple IDEs.
 
 # git
 跟着河神的练习进度即可。
