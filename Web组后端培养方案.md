@@ -1,5 +1,5 @@
 后端主要学习Python，Python的框架和数据库
-# Python:
+# Python:(推荐 **python3** )
 ## 入门篇：
 ### 《A byte of Python》(中文版：《简明python教程》
 
