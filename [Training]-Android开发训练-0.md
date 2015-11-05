@@ -19,5 +19,5 @@
 视图注入框架，简化视图代码编写。
 ### [okhttp](http://square.github.io/okhttp/)
 用于同步网络请求，OkHttp会从很多常用的连接问题中自动恢复。如果您的服务器配置了多个IP地址，当第一个IP连接失败的时候，OkHttp会自动尝试下一个IP。OkHttp还处理了代理服务器问题和SSL握手失败问题。
-### [reactive-android](https://github.com/ReactiveX/RxAndroid)
-响应式编程框架。
+### [rx-android](https://github.com/ReactiveX/RxAndroid)
+Reactive Extension是微软基于响应式编程提出的一种函数式响应式编程的理论，尤其适合于复杂的异步逻辑处理，RxAndroid是Reactive Extension在Android上的binding，其主要基于[RxJava](https://github.com/ReactiveX/RxJava)，在之上提供了一些和Android相关的helper。
