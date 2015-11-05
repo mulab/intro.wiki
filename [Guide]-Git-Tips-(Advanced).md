@@ -1,4 +1,5 @@
-最基本的操作可以参考Github Help的[Bootcamp](https://help.github.com/categories/54/articles)系列（特别是[Fork A Repo](https://help.github.com/articles/fork-a-repo)）
+最基本的操作可以参考Github Help的[Bootcamp](https://help.github.com/categories/54/articles)系列（特别是[Fork A Repo](https://help.github.com/articles/fork-a-repo)），或者糙快猛项目上手[[[Guide] Git Tips (Basics)]]。
+
 目录
 -----
 * [Fork后的项目如何更新](#fork后的项目如何更新)
