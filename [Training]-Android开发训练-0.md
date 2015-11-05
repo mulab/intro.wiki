@@ -11,6 +11,9 @@
 * 解析json/html等。
 * 运用上面的技能实现一个小app。
 
+## 配置Android开发环境
+请参见[[wiki页|[Guide] Android Development Environment Setup]]
+
 ## 可用的第三方库
 ### [Butterknife](https://github.com/JakeWharton/butterknife)
 视图注入框架，简化视图代码编写。
