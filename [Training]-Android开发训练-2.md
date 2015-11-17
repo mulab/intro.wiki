@@ -1,11 +1,11 @@
 # 学习任务
 * 继续学习java基本语法。
-* 学会recycler view的使用方法。
-* 在activity跳转时通过intent传递参数。
-* 能够正确处理各类事件：如Button点击，监听scroll view滚动，监听edit text中内容的变化等。
-* 掌握gson和jsoup解析json和html数据。
-* 学习Android的主线程和工作线程的相关知识。
-* 掌握网络请求，如okhttp。
+* 学会[recycler view](http://developer.android.com/reference/android/support/v7/widget/RecyclerView.html)的使用方法。
+* 在[activity跳转时通过intent传递参数](http://developer.android.com/reference/android/content/Intent.html)。
+* 能够正确处理各类事件：如[Button点击](http://developer.android.com/reference/android/view/View.OnClickListener.html)，[监听scroll view滚动](http://developer.android.com/reference/android/support/v7/widget/RecyclerView.OnScrollListener.html)，[监听edit text中内容的变化](http://developer.android.com/reference/android/text/TextWatcher.html)等。
+* 掌握[gson](https://sites.google.com/site/gson/gson-user-guide)和[jsoup](http://jsoup.org/cookbook/introduction/parsing-a-document)解析json和html数据。
+* 学习Android的[主线程和工作线程](http://developer.android.com/guide/components/processes-and-threads.html)的相关知识。
+* 掌握网络请求，如[okhttp](http://square.github.io/okhttp/2.x/okhttp/)。
 
 # 习题1：
 使用[[Training]Android开发训练1](https://github.com/mulab/intro/wiki/%5BTraining%5D-Android开发训练-1)中习题2的成果。
