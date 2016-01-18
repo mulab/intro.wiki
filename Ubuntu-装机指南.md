@@ -134,9 +134,22 @@ deb-src http://security.ubuntu.com/ubuntu trusty-security multiverse
 ```
 
 ## 安装docker
+添加docker的gpg key
 ```
-wget -qO- https://get.docker.com/ | sh
-sudo usermod -aG docker username
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+```
+如果keyserver被墙需要添加代理参数
+```
+--keyserver-options http-proxy=http://host:port/
+```
+编辑`/etc/apt/sources.list.d/docker.list`,将其内容设置为tuna的镜像源(http://mirrors.tuna.tsinghua.edu.cn/help/#docker)
+```
+# ubuntu 14.04
+deb https://mirrors.tuna.tsinghua.edu.cn/docker/apt/repo ubuntu-trusty main
+```
+安装docker
+```
+sudo apt-get install docker-engine
 ```
 
 ## 安装docker-compose
