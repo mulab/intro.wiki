@@ -34,3 +34,10 @@ The mat file contains four matrix: train_x, train_y, test_x, test_y. Each image 
 You can only use training data to train your model.
 
 If properly implemented, you are expected to get a test accuracy of about 90%.
+
+### Deadline
+2016.01.24. If it is easy for you, quickly finish this and head for level 1.
+
+
+## Level 1
+Building a multi-layer neural network for the same MNIST classification task.
