@@ -1,17 +1,19 @@
 # Registry 安装
+直接使用registry2的镜像
 ```
-git clone https://github.com/mulab/registry.git
 # 生成证书
 openssl genrsa -out key.pem 2048
 openssl req -new -x509 -key key.pem -out cert.pem -days 3650
-fig up
 ```
 
 # 客户端使用
 
-首先获取registry的证书,访问地址`https://<registry-host>/ca.cert`即可
-
-将证书加入到`/etc/docker/certs.d/<registry-host>/ca.crt`中.
+将证书加入到`/etc/docker/certs.d/<registry-host>/ca.crt`中.对于某些系统还需要把证书加入到系统信任中.
+```
+#ubuntu
+sudo cp ca.crt /usr/local/share/ca-certificates/<registry-host>.crt
+sudo update-ca-certificates 
+```
 
 ## Push Image
 
@@ -30,7 +32,7 @@ docker pull <registry-host>/ubuntu:14.04
 
 ## LabmU registry
 
-目前在4服务器上搭建了registry, 需要通过VPN访问, registry的host地址是registry.service.lab.mu
+目前在服务器上搭建了registry, 需要通过VPN访问, registry的host地址是registry.service.lab.mu:5000
 
 目前boot2docker能够使用宿主的vpn网络, 但是要注意如果vpn server上使用的docker网段是默认网段, 需要修改boot2docker种docker0的网段
 
