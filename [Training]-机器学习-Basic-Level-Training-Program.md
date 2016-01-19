@@ -21,7 +21,7 @@ Since it is a simple task with simple algorithms, to implement the core algorith
 You must use a full MNIST dataset rather than Ng's reduced version.
 
 ### Submission Requirments
-Please submit you code along with your report which contains simple illustration of you code and analysis of your result.
+Please submit you code along with your report which contains simple illustration of you code and analysis of your result. Email to hqythu@gmail.com. Your submission should not contain dataset file or saved model(which is toooooo large).
 
 ### Other Notes
 For your convenience, I upload the *.mat file for the full MNIST dataset. The full dataset contains 60000 training images and 10000 test images. Each image is 28*28 and is represented as a vector of 784 numbers, and each image is assigned a label range from 1 to 10 to represent the corresponding number(this is for subscript convention for MATLAB, since MATLAB array subscript start from 1. So we made label 0 to be 10). 
