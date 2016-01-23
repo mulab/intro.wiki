@@ -77,3 +77,25 @@ You may get an accuracy of 96% or more this time.
 
 ## Level 2
 In this task we continue to explore more advance skills for training neural network.
+
+To reduce overfitting we use regularization. It add penalties to too large weight to prevent the model overfit to the training set. For detailed information about how to do regularization, look at week 3 of Ng's course. Note that the bias should not be regularized.
+
+In training multilayer neural network we sometime face the problem of local minimum. We use skills called *Momentum* to replace the traditional gradient update. It add the previous updates(multiplied by a factor smaller than 1) to the current gradient for the current update. You can refer to http://ufldl.stanford.edu/tutorial/supervised/OptimizationStochasticGradientDescent/ and https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Momentum for more information. In practice set momentum factor to 0.9 is a good choice.
+
+In the previous homework we use *mean square error* as loss function. Practically for multi-class classification, a softmax loss turns out to be a better choice, which is a simple extension to logistic regression to multi-class case. Please visit http://ufldl.stanford.edu/tutorial/supervised/SoftmaxRegression/ and https://en.wikipedia.org/wiki/Softmax_function to learn something about that.
+
+### Problem Specification
+Implement the softmax loss layer, and replace the euclidean one in level 1.
+
+Implement regularization and momentum update. Be careful when choosing your parameters.
+
+Do the same experiments as level 1.
+
+### Submission Requirements
+The same as before.
+
+### Other Notes
+This should be easy. You are expected to get 98% accuracy on test set.
+
+### Deadline
+2016.02.04.
