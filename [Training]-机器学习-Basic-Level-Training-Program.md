@@ -49,7 +49,7 @@ In this homework, use euclidean loss (i.e. square of difference between outcomes
 The activation function right after each layer have several kinds, each has different impact on performance of the network. The most common is, sigmoid, ReLU(rectified linear), hyperbolic tangent. Be sure to learn them well before start your coding (use Google or just view http://ufldl.stanford.edu/tutorial/supervised/MultiLayerNeuralNetworks/)
 
 ### Problem Specification
-Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 0.
+Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 0. Plot the value of loss function and accuracy to every epoch during training (both on training and test dataset).
 
 1. Construct a neural network with one hidden layer, and compare the difference of using different activation function (at least you should compare sigmoid and ReLU). You can discuss the difference in training time, convergence, and accuracy.
 
@@ -67,7 +67,13 @@ You should be careful with weight initialization. All-zero initialization is not
 
 You'd better use mini-batch stochastic gradient descent rather than use whole dataset each time. This can better prevent you to be trapped into local minimal, and accelerate the learning process (less epochs needed). You can view week 10 of Ng's course for that knowledge.
 
+During your training, you'd better print the loss and accuracy evaluated on both training set and test set. If carefully observed you can see a significant overfitting.
+
 You may get an accuracy of 96% or more this time.
 
 ### Deadline
 2016.01.31.
+
+
+## Level 2
+In this task we continue to explore more advance skills for training neural network.
