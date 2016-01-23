@@ -61,7 +61,7 @@ Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 
 The same as before.
 
 ### Other Notes
-I upload the MATLAB framework for this homework in my neural network course to http://pan.baidu.com/s/1o7gj89s (HW1.rar). The code is well modularized and you only need to implement forward and backprop algorithm for some required layers. If you use python, you may also benefit from the code organization and use in your code.
+I upload the MATLAB framework for this homework in my neural network course to http://pan.baidu.com/s/1o7gj89s (HW1.rar). The code is well modularized and you only need to implement forward and backprop algorithm for some required layers. If you use python, you may also benefit from the code organization and use in your code. Even though you have the resources, I strongly recommend you to implement your framework yourself and use this as a reference, since is contains some more advanced topics haven't been covered yet.
 
 You should be careful with weight initialization. All-zero initialization is not a good practice. Practically we use a random initialization with normal or uniform distribution to W while leave bias to zero as before. Randomization should be zero-centerd. Carefully choose the standard deviation of your random distribution. Multilayer neural network is no longer a convex optimization problem, so a bad initial value can result in non-convergence.
 
