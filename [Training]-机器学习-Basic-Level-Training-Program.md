@@ -23,7 +23,7 @@ Since it is a simple task with simple algorithms, to implement the core algorith
 
 You must use a full MNIST dataset rather than Ng's reduced version.
 
-### Submission Requirments
+### Submission Requirements
 Please submit you code along with your report which contains simple illustration of you code and analysis of your result. Email to hqythu@gmail.com. Your submission should not contain dataset file or saved model(which is toooooo large).
 
 ### Other Notes
@@ -40,4 +40,30 @@ If properly implemented, you are expected to get a test accuracy of about 90%.
 
 
 ## Level 1
-Building a multi-layer neural network for the same MNIST classification task.
+Building a multi-layer neural network for the same MNIST classification task. This correspond to week 4 and 5 of Coursera by Andrew Ng. You can also have a glance at http://ufldl.stanford.edu/tutorial/supervised/MultiLayerNeuralNetworks/ for more detailed knowledge.
+
+You are going to implement the forward and backward propagation algorithm for training. Backpropagation for gradients calculation turns out to be the most important and subtle point of neural network. Please spend enough time and work to figure it out.
+
+In this homework, use euclidean loss (i.e. square of difference between outcomes and labels) as the cost function and do gradient descend. Use the same technique as before, let your network output 10 numbers which represent the probabilities(let just think as it) of each category, and thus the one with largest value should be the final prediction. The label is constructed use one-vs-all skill, which means each label is a vector of 10 elements, with the position of the actual label be 1 and the other to be 0.
+
+The activation function right after each layer have several kinds, each has different impact on performance of the network. The most common is, sigmoid, ReLU(rectified linear), hyperbolic tangent. Be sure to learn them well before start your coding (use Google or just view http://ufldl.stanford.edu/tutorial/supervised/MultiLayerNeuralNetworks/)
+
+### Problem Specification
+Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 0.
+
+1. Construct a neural network with one hidden layer, and compare the difference of using different activation function (at least you should compare sigmoid and ReLU). You can discuss the difference in training time, convergence, and accuracy.
+
+2. Construct a neural network with two hidden layer, and do the task above. Compare the difference of one and two hidden layer.
+
+3. If you have more time, try add more layers to do some experiments and analysis the result.
+
+### Submission Requirements
+The same as before.
+
+### Other Notes
+I upload the MATLAB framework for this homework in my neural network course to http://pan.baidu.com/s/1o7gj89s (HW1.rar). The code is well modularized and you only need to implement forward and backprop algorithm for some required layers. If you use python, you may also benefit from the code organization and use in your code.
+
+You should be careful with weight initialization. All-zero initialization is not a good practice. Practically we use a random initialization with normal or uniform distribution to W while leave bias to zero as before. Randomization should be zero-centerd. Carefully choose the standard deviation of your random distribution. Multilayer neural network is no longer a convex optimization problem, so a bad initial value can result in non-convergence.
+
+### Deadline
+2016.01.28.
