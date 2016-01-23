@@ -67,5 +67,7 @@ You should be careful with weight initialization. All-zero initialization is not
 
 You'd better use mini-batch stochastic gradient descent rather than use whole dataset each time. This can better prevent you to be trapped into local minimal, and accelerate the learning process (less epochs needed). You can view week 10 of Ng's course for that knowledge.
 
+You may get an accuracy of 96% or more this time.
+
 ### Deadline
 2016.01.31.
