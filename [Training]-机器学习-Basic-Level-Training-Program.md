@@ -51,9 +51,9 @@ The activation function right after each layer have several kinds, each has diff
 ### Problem Specification
 Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 0. Plot the value of loss function and accuracy to every epoch during training (both on training and test dataset).
 
-1. Construct a neural network with one hidden layer, and compare the difference of using different activation function (at least you should compare sigmoid and ReLU). You can discuss the difference in training time, convergence, and accuracy.
+1. Construct a neural network with one hidden layer, and compare the difference of using different activation function (at least you should compare sigmoid and ReLU). You can discuss the difference in training time, convergence, and accuracy. Simply analyse the result.
 
-2. Construct a neural network with two hidden layer, and do the task above. Compare the difference of one and two hidden layer.
+2. Construct a neural network with two hidden layer, and do the task above. Compare the difference of one and two hidden layer and do the analysis.
 
 3. If you have more time, try add more layers to do some experiments and analyse the result.
 
