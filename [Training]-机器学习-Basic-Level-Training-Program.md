@@ -97,5 +97,7 @@ The same as before.
 ### Other Notes
 This should be easy. You are expected to get 98% accuracy on test set.
 
+Discussion: should there be activation function in the last fcLayer(just before the softmax)? Do experiment and discuss your result.
+
 ### Deadline
 2016.02.04.
