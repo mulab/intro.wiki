@@ -66,4 +66,4 @@ I upload the MATLAB framework for this homework in my neural network course to h
 You should be careful with weight initialization. All-zero initialization is not a good practice. Practically we use a random initialization with normal or uniform distribution to W while leave bias to zero as before. Randomization should be zero-centerd. Carefully choose the standard deviation of your random distribution. Multilayer neural network is no longer a convex optimization problem, so a bad initial value can result in non-convergence.
 
 ### Deadline
-2016.01.28.
+2016.01.31.
