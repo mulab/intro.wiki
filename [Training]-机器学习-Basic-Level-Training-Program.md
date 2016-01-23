@@ -55,7 +55,7 @@ Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 
 
 2. Construct a neural network with two hidden layer, and do the task above. Compare the difference of one and two hidden layer.
 
-3. If you have more time, try add more layers to do some experiments and analysis the result.
+3. If you have more time, try add more layers to do some experiments and analyse the result.
 
 ### Submission Requirements
 The same as before.
