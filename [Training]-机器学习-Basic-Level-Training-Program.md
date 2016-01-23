@@ -65,5 +65,7 @@ I upload the MATLAB framework for this homework in my neural network course to h
 
 You should be careful with weight initialization. All-zero initialization is not a good practice. Practically we use a random initialization with normal or uniform distribution to W while leave bias to zero as before. Randomization should be zero-centerd. Carefully choose the standard deviation of your random distribution. Multilayer neural network is no longer a convex optimization problem, so a bad initial value can result in non-convergence.
 
+You'd better use mini-batch stochastic gradient descent rather than use whole dataset each time. This can better prevent you to be trapped into local minimal, and accelerate the learning process (less epochs needed). You can view week 10 of Ng's course for that knowledge.
+
 ### Deadline
 2016.01.31.
