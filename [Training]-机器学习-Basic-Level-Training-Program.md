@@ -57,6 +57,8 @@ Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 
 
 3. If you have more time, try add more layers to do some experiments and analyse the result.
 
+Discussion: How will the standard deviation of the initial weight influence your result? And discuss why.
+
 ### Submission Requirements
 The same as before.
 
@@ -91,13 +93,13 @@ Implement regularization and momentum update. Be careful when choosing your para
 
 Do the same experiments as level 1.
 
+Discussion: should there be activation function in the last fcLayer(just before the softmax)? Do experiment and discuss your result.
+
 ### Submission Requirements
 The same as before.
 
 ### Other Notes
 This should be easy. You are expected to get 98% accuracy on test set.
-
-Discussion: should there be activation function in the last fcLayer(just before the softmax)? Do experiment and discuss your result.
 
 ### Deadline
 2016.02.04.
