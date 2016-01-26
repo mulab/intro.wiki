@@ -57,7 +57,9 @@ Use *Euclidean Loss* for the whole homework. Use the same dataset file as level 
 
 3. If you have more time, try add more layers to do some experiments and analyse the result.
 
-Discussion: How will the standard deviation of the initial weight influence your result? And discuss why.
+Discussion: 
+1. How will the standard deviation of the initial weight influence your result? And discuss why.
+2. Why ReLU seems to be faster in terms of convergence?
 
 ### Submission Requirements
 The same as before.
