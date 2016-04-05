@@ -77,7 +77,7 @@ $ git rebase -i --autosquash xxxxx^
 ```
 另外，如果一个pull request被指出某个commit有问题也可以这样来修改该commit，之后再`git push -f`即可
 
-如果有问题的commit是当前分支的最后一个commit，你可以在做出必要的改动之后，通过`git add`添加涌来修补的改动，然后通过`git commit --amend`将改动修补到上一个提交中
+如果有问题的commit是当前分支的最后一个commit，你可以在做出必要的改动之后，通过`git add`添加用来修补的改动，然后通过`git commit --amend`将改动修补到上一个提交中
 Cheat Sheet
 -------------
 ![All text](http://mulab.github.io/try-git/git-cheat-sheet.svg)
