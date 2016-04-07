@@ -12,3 +12,4 @@ DOCKER_OPTS+=" -H unix:///var/run/docker.sock --tlsverify --tlscacert=/var/docke
 ```
 sudo service docker restart
 ```
+如果遇到任何问题可以查看`/var/log/upstart/docker.log`来检查错误信息
