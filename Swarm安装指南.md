@@ -8,3 +8,7 @@ CA只用创建一次，之后在不同的结点上分别创建csr然后到CA的s
 ```
 DOCKER_OPTS+=" -H unix:///var/run/docker.sock --tlsverify --tlscacert=/var/docker/ca.pem --tlscert=/var/docker/server-cert.pem --tlskey=/var/docker/server-key.pem -H tcp://<ip>:2376"
 ```
+重启docker服务
+```
+sudo service docker restart
+```
