@@ -13,3 +13,20 @@ DOCKER_OPTS+=" -H unix:///var/run/docker.sock --tlsverify --tlscacert=/var/docke
 sudo service docker restart
 ```
 如果遇到任何问题可以查看`/var/log/upstart/docker.log`来检查错误信息
+
+## 配置swarm
+
+```
+swarm:
+  image: swarm:1.1.3
+  command: manage --tlsverify --tlscacert=/certs/ca.pem --tlscert=/certs/server-cert.pem --tlskey=/certs/server-key.pem -H 0.0.0.0:3376 --replication --advertise <manager-ip>:3376 consul://<consul-ip>:8500 
+  volumes:
+    - /var/docker:/certs:ro
+  ports:
+    - "<manager-ip>:3376:3376"
+  restart: always
+agent:
+  image: swarm:1.1.3
+  command: join --advertise=<docker-ip>:2376 consul://<consul-ip>:8500
+  restart: always
+```
