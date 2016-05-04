@@ -1,23 +1,5 @@
-#环境配置
-## 梯子
-如果遇到链接失败等错误并且没有自己的梯子请联系[张阳坤](mailto:hubert.zyk@gmail.com)
-
-## XCode 7
-请从[App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)上下载最新的XCode 7版本，如果遇到流量问题可考虑使用IPv6代理。
-
-下载完毕之后第一次运行时会安装命令行工具，会自动安装上git等。
-
-## CocoaPods
-在终端（Terminal.app）中运行
-
-	sudo gem install cocoapods
-或参考官网上的[教程](https://guides.cocoapods.org/using/getting-started.html)进行安装
-
-## AppCode(可选)
-AppCode是JetBrain公司推出的进行iOS OS X开发的工具，其代码格式化等功能比XCode更完善一些，可在[官网](https://www.jetbrains.com/objc/)下载。
-
-作为一家良心公司，JetBrain旗下各种IDE对学生免费，请自行使用学校邮箱进行[申请](https://www.jetbrains.com/student/)。
-
+# 配置iOS开发环境
+请参见[[wiki页|[Guide] iOS Development Environment Setup]]
 
 
 #入门任务列表
