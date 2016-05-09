@@ -20,6 +20,7 @@ JDK的全称是Java SE Development Kit，也就是Java 开发工具箱。JDK是J
 * Android Studio官方网站地址 http://developer.android.com/sdk/installing/studio.html
 * Android Studio/SDK Manager各个平台单独下载地址 http://developer.android.com/sdk/index.html#Other
 * Android安卓开发国内镜像 http://wear.techbrood.com/sdk/installing/studio.html
+* Android国内镜像站列表 http://www.androiddevtools.cn/
 
 在Android SDK Manager中，可以下载更新build tools，sdk，support library等。
 It is recommended to keep only one copy of SDK on your computer, and share it among multiple IDEs.
