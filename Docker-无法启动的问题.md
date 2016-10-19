@@ -11,7 +11,7 @@
 cd /docker/consul
 docker-compose stop
 docker-compose rm
-docker volume -v consul_data
+docker volume rm consul_data
 docker-compose up -d
 ```
 通过docker-compose logs 没有错误信息后方正常
