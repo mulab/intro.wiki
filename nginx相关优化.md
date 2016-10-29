@@ -13,7 +13,7 @@ echo "* hard niofile 65535" >> /etc/security/limits.conf
 
 nginx.conf
 ```
-worker_processes 12; # based on processor core
+worker_processes auto; # let nginx decides
 events {
     worker_connections 20000; # increase worker connections
     # multi_accept on;
