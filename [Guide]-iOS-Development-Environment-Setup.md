@@ -1,7 +1,7 @@
 iOS开发需要Mac OS，常用IDE有XCode和AppCode，第三方库管理常用CocoaPods。
 
-## XCode 7
-请从[App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)上下载最新的XCode 7版本，如果遇到流量和网速问题可考虑使用IPv6代理或翻墙。
+## XCode 8
+请从[App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)上下载最新的XCode 8版本，如果遇到流量和网速问题可考虑使用IPv6代理或翻墙。
 
 下载完毕之后第一次运行时会安装命令行工具，会自动安装上`git`等工具。
 
