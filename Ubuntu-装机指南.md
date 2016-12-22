@@ -43,7 +43,6 @@ dns-nameservers xxx.xxx.xxx.xxx xxx.xxx.xxx.xxx
 0. 测试此时ssh登陆是否需要密码
 0. 用root权限编辑`/etc/ssh/sshd_config`,找到`# PasswordAuthentication yes`改为`PasswordAuthentication no`
 0. `sudo service ssh restart`,并在没有key的机器上尝试登陆,应当显示`Permission denied (publickey).`
-0. 编辑`sshd_config`修改端口`Port 22`为其他端口
 
 ## 用户
 
