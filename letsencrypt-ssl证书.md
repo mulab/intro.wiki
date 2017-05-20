@@ -138,3 +138,8 @@ server {
 	include /etc/nginx/snippets/letsencrypt.conf;
 }
 ```
+
+# 手动刷新证书
+```shell
+docker-compose -f letsencrypt.yml run ssl renew
+```
