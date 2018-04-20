@@ -9,7 +9,7 @@
 * [换源](#%E6%8D%A2%E6%BA%901404)
 * [docker](#%E5%AE%89%E8%A3%85docker)
 * [compose](#%E5%AE%89%E8%A3%85docker-compose)
-* [LVM](#LVM)
+* [LVM](#lvm)
 
 ## 安装
 
@@ -224,7 +224,7 @@ lvm> lvs
   LV     VG     Attr      LSize Pool Origin Data%  Move Log Copy%  Convert
   root   IBM-vg -wi-ao--- 1.81t                                           
   swap_1 IBM-vg -wi-ao--- 3.99g                                           
-lvm> lvextend -L +1.81T /dev/IBM-vg/root
+lvm> lvextend -l +100%FREE /dev/IBM-vg/root
   Rounding size to boundary between physical extents: 1.81 TiB
   Extending logical volume root to 3.62 TiB
   Logical volume root successfully resized
@@ -232,12 +232,6 @@ lvm> lvs
   LV     VG     Attr      LSize Pool Origin Data%  Move Log Copy%  Convert
   root   IBM-vg -wi-ao--- 3.62t                                           
   swap_1 IBM-vg -wi-ao--- 3.99g   
-```
-注意, 不要试图将磁盘的整个剩余都用来extend, 否则会报错
-```
-Rounding size to boundary between physical extents: 1.82 TiB
-  Extending logical volume root to 3.63 TiB
-  Insufficient free space: 477103 extents needed, but only 476932 available
 ```
 最后, 我们需要`sudo resize2fs /dev/IBM-vg/root`来刷新文件系统
 ```
